@@ -78,8 +78,9 @@ conda-managed scientific environments.
   threat model of the backend you choose, and containers share the host kernel —
   a kernel vulnerability is a sandbox-escape vulnerability. If you're executing
   deliberately adversarial code from untrusted third parties, pair it with a
-  hardened runtime (gVisor, Kata) or use a microVM-based service. We'd rather say
+  hardened runtime (gVisor, Kata, Edera; see [Kubernetes best practices](backends.md#kubernetes-best-practices)) or) or use a microVM-based service. We'd rather say
   this plainly than let you discover it later.
+  
 - **You operate it.** No hosted control plane means no one else is patching your
   base images or watching your capacity.
 - **Cold starts are yours to manage.** Pooling helps a great deal, but the first
